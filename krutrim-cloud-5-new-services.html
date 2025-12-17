@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krutrim Cloud - Major Update: 5 New Core Services</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        .header {
+            padding: 0;
+            line-height: 0;
+            overflow: hidden;
+        }
+        .header a {
+            display: block;
+            line-height: 0;
+        }
+        .logo {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-width: 100%;
+        }
+        .hero {
+            padding: 0px 20px 0px 20px;
+            text-align: center;
+            background: #ffffff;
+        }
+        .hero h1 {
+            color: #1a1a1a;
+            font-size: 32px;
+            font-weight: 700;
+            margin: 0 0 15px 0;
+            line-height: 1.4;
+        }
+        .hero p {
+            color: #666666;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 0;
+        }
+        .content {
+            padding: 20px;
+        }
+        .intro {
+            color: #333333;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .section-icon {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+        }
+        .section h2 {
+            color: #1a1a1a;
+            font-size: 22px;
+            font-weight: 600;
+            margin: 0;
+            line-height: 1.4;
+        }
+        .section-description {
+            color: #333333;
+            font-size: 15px;
+            line-height: 1.4;
+            margin: 0 0 20px 0;
+        }
+        .section ul {
+            margin: 0 0 15px 0;
+            padding-left: 20px;
+            color: #1a1a1a;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .section li {
+            margin-bottom: 10px;
+        }
+        .perfect-for {
+            color: #333333;
+            font-size: 14px;
+            line-height: 1.4;
+            margin: 15px 0 0 0;
+        }
+        .perfect-for strong {
+            color: #4ba25c;
+        }
+        .perfect-for-text {
+            color: #373737;
+        }
+        .load-balancer-section {
+            margin-bottom: 40px;
+        }
+        .lb-types {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .lb-type h3 {
+            color: #1a1a1a;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 15px 0;
+        }
+        .lb-type ul {
+            margin: 0;
+            padding-left: 20px;
+            color: #1a1a1a;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .lb-type li {
+            margin-bottom: 10px;
+        }
+        .divider {
+            border: 0;
+            border-top: 1px solid #e0e0e0;
+            margin: 40px 0;
+        }
+        .benefits-section {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 30px 0;
+            margin-bottom: 30px;
+        }
+        .benefits-section h2 {
+            color: #1a1a1a;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 0 25px 0;
+            text-align: center;
+        }
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .benefit-card {
+            background: linear-gradient(-30.39deg, #edf7f3 37.17%, #ffffff 128.5%);
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 12px;
+        }
+        .benefit-card h3 {
+            color: #1a1a1a;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+            line-height: 1.5;
+        }
+        .benefit-card p {
+            color: #1a1a1a;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+        }
+        .cta {
+            text-align: center;
+            padding: 20px 20px;
+        }
+        .cta p {
+            color: #333333;
+            font-size: 15px;
+            line-height: 1.5;
+            margin: 0 0 25px 0;
+        }
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #00A86B 0%, #00C878 100%);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+        }
+        .footer {
+            background-color: #f3f7f9;
+            color: #181e22;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .footer-logo {
+            height: 18px;
+            width: auto;
+            max-width: 100%;
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.7;
+        }
+        .footer-links {
+            margin: 20px 0;
+        }
+        .footer-links a {
+            color: #181e22;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+        .footer-text {
+            color: #181e22;
+            font-size: 12px;
+            line-height: 1.5;
+            margin-top: 15px;
+            opacity: 0.7;
+        }
+        @media only screen and (max-width: 600px) {
+            .hero h1 {
+                font-size: 26px;
+            }
+            .lb-types {
+                grid-template-columns: 1fr;
+            }
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-links a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="header">
+            <a href="https://cloud.olakrutrim.com">
+                <img src="Assets/header.png" alt="Krutrim Cloud" class="logo">
+            </a>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="hero">
+            <h2>Major Update: 5 New Core Services on Krutrim Cloud</h2>
+            <p>Auto-scale confidently with production-ready Kubernetes, traffic management, private networking, and certificate automation</p>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <p class="intro">
+                Hi there,<br><br>
+                We're excited to announce a major expansion of the <a href="https://cloud.olakrutrim.com" style="color: #00A86B; text-decoration: none; font-weight: bold;">Krutrim Cloud</a> platform with five new core services designed to help you run modern, scalable, and secure workloads in production.
+            </p>
+
+            <!-- Auto-scaling Groups -->
+            <div class="section">
+                <div class="section-header">
+                    <img src="Assets/auto-scaling.svg" alt="Auto-scaling" class="section-icon">
+                    <h2>Auto-scaling Groups (ASG)</h2>
+                </div>
+                <p class="section-description">
+                    Automate capacity management for VM fleets and Kubernetes node pools with flexible, policy-driven scaling.
+                </p>
+                <ul>
+                    <li>Scale horizontally based on CPU, memory, custom metrics, and schedules</li>
+                    <li>Target-tracking and scheduled policies for predictable autoscaling</li>
+                    <li>Integration with Managed Kubernetes node pools for automatic cluster scaling</li>
+                    <li>Spot/preemptible instance support and mixed-instance policies for cost optimization</li>
+                    <li>Health checks, graceful draining, and rolling replacement for safe scale-in/out</li>
+                </ul>
+                <p class="perfect-for">
+                    <strong>Perfect for:</strong> <span class="perfect-for-text">web tiers, worker fleets, ML inference nodes, and cost-optimized workloads.</span>
+                </p>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Managed Kubernetes Service -->
+            <div class="section">
+                <div class="section-header">
+                    <img src="Assets/managed-kubernetes.svg" alt="Managed Kubernetes" class="section-icon">
+                    <h2>Managed Kubernetes Service</h2>
+                </div>
+                <p class="section-description">
+                    Run Kubernetes without the operational burden of managing clusters, control planes, and upgrades.
+                </p>
+                <ul>
+                    <li>Fully managed control plane with automatic upgrades and patching</li>
+                    <li>Native integration with Krutrim VMs, Load Balancers, Storage, and Auto-scaling Groups</li>
+                    <li>Cluster and node auto-scaling (via Auto-scaling Group integration)</li>
+                    <li>Secure multi-tenant isolation and IAM integration</li>
+                    <li>Add-ons for monitoring, logging, and cost visibility</li>
+                </ul>
+                <p class="perfect-for">
+                    <strong>Perfect for:</strong> <span class="perfect-for-text">microservices, AI inference workloads, internal platforms, and app modernization.</span>
+                </p>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Load Balancers -->
+            <div class="section load-balancer-section">
+                <div class="section-header">
+                    <img src="Assets/load-balancers.svg" alt="Load Balancers" class="section-icon">
+                    <h2>Load Balancers</h2>
+                </div>
+                <p class="section-description">
+                    Two purpose-built load balancers to fit different traffic patterns and performance requirements.
+                </p>
+                <div class="lb-types">
+                    <div class="lb-type">
+                        <h3>Application Load Balancer</h3>
+                        <ul>
+                            <li>Layer 7 HTTP/HTTPS routing</li>
+                            <li>Host and path-based routing rules</li>
+                            <li>WebSocket and gRPC support</li>
+                            <li>TLS termination via Certificate Manager</li>
+                        </ul>
+                    </div>
+                    <div class="lb-type">
+                        <h3>Network Load Balancer</h3>
+                        <ul>
+                            <li>Layer 4 TCP/UDP pass-through</li>
+                            <li>Ultra-low latency, high throughput</li>
+                            <li>Handles millions of concurrent connections</li>
+                            <li>Ideal for gaming, VoIP, IoT</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Krutrim DNS -->
+            <div class="section">
+                <div class="section-header">
+                    <img src="Assets/krutrim-dns.svg" alt="Krutrim DNS" class="section-icon">
+                    <h2>Krutrim DNS - Private Hosted Zones</h2>
+                </div>
+                <p class="section-description">
+                    Private DNS for internal name resolution and service discovery across your VPCs and hybrid environments.
+                </p>
+                <ul>
+                    <li>DNS resolution within private networks</li>
+                    <li>Cross-VPC and multi-region support</li>
+                    <li>Works seamlessly with Kubernetes services and internal apps</li>
+                    <li>Enforces namespace boundaries and resolution policies</li>
+                </ul>
+                <p class="perfect-for">
+                    <strong>Perfect for:</strong> <span class="perfect-for-text">multi-tier apps, microservices, hybrid setups, and internal-only services.</span>
+                </p>
+            </div>
+
+            <hr class="divider">
+
+            <!-- Certificate Manager -->
+            <div class="section">
+                <div class="section-header">
+                    <img src="Assets/certificate-manager.svg" alt="Certificate Manager" class="section-icon">
+                    <h2>Krutrim Certificate Manager</h2>
+                </div>
+                <p class="section-description">
+                    Centralized certificate lifecycle management to keep your endpoints secure and compliant.
+                </p>
+                <ul>
+                    <li>Automated issuance, rotation, and renewal of TLS certificates</li>
+                    <li>Supports internal and public-facing certificates</li>
+                    <li>Integrated with Load Balancers, Kubernetes Ingress, and autoscaled fleets</li>
+                    <li>Reduces the risk of downtime due to expired certificates</li>
+                </ul>
+                <p class="perfect-for">
+                    <strong>Perfect for:</strong> <span class="perfect-for-text">web/API security, mTLS setups, and zero-trust architectures.</span>
+                </p>
+            </div>
+
+            <!-- Platform-Wide Benefits -->
+            <div class="benefits-section">
+                <h2>Platform-Wide Benefits</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <img src="Assets/Platform wide benefits/automation.svg" alt="Automation" class="benefit-icon">
+                        <h3>Automation</h3>
+                        <p>Reduce manual operations with managed control planes, auto-scaling groups, and policy-driven management.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="Assets/Platform wide benefits/security.svg" alt="Security" class="benefit-icon">
+                        <h3>Security</h3>
+                        <p>Strong defaults, certificate automation, private DNS, and private networking.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="Assets/Platform wide benefits/performance.svg" alt="Performance" class="benefit-icon">
+                        <h3>Performance</h3>
+                        <p>Enterprise-grade networking, low-latency load balancing, and scalable clusters.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="Assets/Platform wide benefits/cost-efficiency.svg" alt="Cost Efficiency" class="benefit-icon">
+                        <h3>Cost Efficiency</h3>
+                        <p>Spot instance support and mixed-instance autoscaling policies for optimized spend.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <img src="Assets/Platform wide benefits/operability.svg" alt="Operability" class="benefit-icon">
+                        <h3>Operability</h3>
+                        <p>Unified observability and lifecycle management across compute, networking, and certificates.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="cta">
+                <p>If you'd like to start using these services or need help designing your architecture on Krutrim Cloud, our team is here to help.</p>
+                <a href="https://cloud.olakrutrim.com/contact" class="cta-button">Talk to Krutrim Cloud</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <img src="Assets/ola-krutrim-logo.png" alt="Krutrim Cloud" class="footer-logo">
+            <div class="footer-links">
+                <a href="https://cloud.olakrutrim.com/contact">Get in touch</a>
+                <a href="https://cloud.olakrutrim.com/terms">Terms and Conditions</a>
+                <a href="https://cloud.olakrutrim.com/privacy">Privacy Policy</a>
+            </div>
+            <p class="footer-text">
+                © 2024. All rights reserved.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
